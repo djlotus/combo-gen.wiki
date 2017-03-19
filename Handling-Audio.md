@@ -44,6 +44,6 @@ _**Should we use a single audio file for all the scratch possibilities of a samp
 
 After a bit more research it appears this last idea is actually possible. I'm not sure of the limitations or performance implications but, managing a single audio file per library *seems* the better option from a maintenance standpoint.
 
-A (probable) issue is with using .mp3 for the audio files if taking an *concatenate files* approach is the way .mp3 behaves. When exporting as .mp3, extra time is added to the file in the beginning and the end. As I understand it, this is a product of the file format and there is no way around it. For example:
+A (probable) issue with using .mp3 for the audio files if taking an *concatenate files* approach is the way .mp3 behaves. When exporting as .mp3, extra time is added to the file in the beginning and the end. As I understand it, this is a product of the file format and there is no way around it. For example:
 
 When recording a sample for the baby scratch, the sample length in time is 0.5s. When the file is exported as .mp3, 0.026s is added to the beginning and end making the total sample length in time 0.552s. Most programs will strip this from the file on playback so normally it isn't an issue. In our case, that may seriously hinder our ability to concatenate multiple files and loop the playback. This makes the *audio sprite* method more appealing.
